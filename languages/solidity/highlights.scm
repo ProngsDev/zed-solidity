@@ -310,11 +310,11 @@
 ; Comments
 (comment) @comment @spell
 
-((comment) @comment.documentation
-  (#match? @comment.documentation "^///[^/]"))
+((comment) @comment.doc
+  (#match? @comment.doc "^///[^/]"))
 
-((comment) @comment.documentation
-  (#match? @comment.documentation "^///$"))
+((comment) @comment.doc
+  (#match? @comment.doc "^///$"))
 
-((comment) @comment.documentation
-  (#match? @comment.documentation "^/\\*\\*[^*].*\\*/$"))
+((comment) @comment.doc
+  (#match? @comment.doc "^/\\*\\*[^*].*\\*/$"))
